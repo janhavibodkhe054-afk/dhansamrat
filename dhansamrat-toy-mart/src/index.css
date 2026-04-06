@@ -1,0 +1,62 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global brand defaults */
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body text-slate-800 bg-white;
+}
+
+/* Reusable helpers */
+.section-pad {
+  @apply px-4 sm:px-6 lg:px-10;
+}
+
+.container-max {
+  @apply mx-auto w-full max-w-7xl;
+}
+
+/* Fade-in on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+
+/* Subtle diagonal pattern overlay (SVG data URI) */
+.hero-pattern {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(245, 240, 216, 0.12) 1px, transparent 0),
+    radial-gradient(circle at 12px 12px, rgba(0, 181, 200, 0.10) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Marquee */
+.marquee {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
