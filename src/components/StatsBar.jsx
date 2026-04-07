@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const stats = [
   { end: 20, suffix: "+", label: "Years of Experience", isNumber: true },
-  { end: 500, suffix: "+", label: "Happy Families", isNumber: true },
+  { end: 350000, suffix: "+", label: "Happy Families", isNumber: true },
   { end: 1000, suffix: "+", label: "Products Available", isNumber: true },
   { end: null, display: "Pan India", label: "Franchise Vision", isNumber: false },
 ];

@@ -16,18 +16,14 @@ const socialLinks = [
   {
     label: "Facebook",
     icon: <FaFacebook />,
-    href: "https://www.facebook.com/",
+    href: "https://www.facebook.com/share/1Du2uZM6Sj/",
   },
   {
     label: "Instagram",
     icon: <FaInstagram />,
-    href: "https://www.instagram.com/",
+    href: "https://www.instagram.com/dhansamrat.in?utm_source=qr&igsh=Z3Q2M2drdTlreGw5",
   },
-  {
-    label: "LinkedIn",
-    icon: <FaLinkedin />,
-    href: "https://www.linkedin.com/",
-  },
+  
 ];
 
 export default function Navbar() {

@@ -2,9 +2,9 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const contactInfo = [
-  { icon: "📞", label: "Phone", value: "+91 99875 57174" },
+ 
   { icon: "✉️", label: "Email", value: "sales@dhansamrat.com" },
-  { icon: "🌐", label: "Website", value: "www.dhansamrat.com" },
+  
   {
     icon: "📍",
     label: "Address",
@@ -12,19 +12,32 @@ const contactInfo = [
   },
 ];
 
+const teamContacts = [
+  { role: "Sales Team 1", number: "+91 99875 57174" },
+  { role: "Sales Team 2", number: "+91 98765 43210" },
+  { role: "Sales Team 3", number: "+91 97654 32109" },
+  { role: "Support Team", number: "+91 91234 56789" },
+];
+
 export default function Contact() {
   const [form, setForm] = useState({
     name: "",
     phone: "",
     message: "",
+    department: "Sales Team 1",
   });
 
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "919987557174";
+    const selectedContact = teamContacts.find(
+      (item) => item.role === form.department
+    );
+
+    const whatsappNumber = selectedContact.number.replace(/\D/g, "");
 
     const text = `Hello Dhansamrat,%0A
+Department: ${form.department}%0A
 Name: ${form.name}%0A
 Phone: ${form.phone}%0A
 Message: ${form.message}`;
@@ -34,7 +47,6 @@ Message: ${form.message}`;
 
   return (
     <main className="w-full min-h-screen bg-white overflow-hidden">
-
       {/* HERO */}
       <motion.section
         initial={{ opacity: 0, y: 40 }}
@@ -43,7 +55,6 @@ Message: ${form.message}`;
         className="w-full px-4 md:px-10 lg:px-20 py-16 bg-gradient-to-br from-[#FFF8E1] via-white to-[#FDECEC]"
       >
         <div className="w-full grid md:grid-cols-2 gap-10 items-center">
-
           {/* LEFT */}
           <div>
             <div className="inline-flex items-center gap-2 bg-[#FFF8E1] px-4 py-2 rounded-full text-[#6A1B1A] text-xs font-semibold uppercase">
@@ -56,13 +67,13 @@ Message: ${form.message}`;
             </h1>
 
             <p className="mt-4 text-[#4A0F0F]/70 text-lg">
-              For product enquiry, bulk orders or franchise — connect with us directly on WhatsApp.
+              For product enquiry, bulk orders or franchise — connect with us
+              directly on WhatsApp.
             </p>
           </div>
 
           {/* RIGHT BOX */}
           <div className="bg-white rounded-3xl p-6 shadow-lg border border-yellow-200">
-
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-[#FFF8E1] p-4 rounded-xl">
                 <p className="text-xs text-[#6A1B1A] uppercase">Response</p>
@@ -81,19 +92,15 @@ Message: ${form.message}`;
                 sales@dhansamrat.com
               </p>
             </div>
-
           </div>
         </div>
       </motion.section>
 
       {/* CONTENT */}
       <section className="w-full px-4 md:px-10 lg:px-20 py-16">
-
         <div className="grid lg:grid-cols-2 gap-12">
-
           {/* CONTACT INFO */}
           <div className="bg-white rounded-3xl p-8 shadow-lg border border-yellow-200">
-
             <h2 className="text-3xl font-bold text-[#4A0F0F] mb-6">
               Get in touch
             </h2>
@@ -117,23 +124,67 @@ Message: ${form.message}`;
               ))}
             </div>
 
+            {/* TEAM CONTACTS ADDED */}
+            <div className="mt-8">
+              <h3 className="text-xl font-bold text-[#4A0F0F] mb-4">
+                Team Contacts
+              </h3>
+
+              <div className="space-y-3">
+                {teamContacts.map((member, i) => (
+                  <a
+                    key={i}
+                    href={`https://wa.me/${member.number.replace(/\D/g, "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex justify-between items-center p-4 rounded-xl bg-[#FDECEC] hover:bg-[#FFF8E1] transition"
+                  >
+                    <div>
+                      <p className="font-semibold text-[#4A0F0F]">
+                        {member.role}
+                      </p>
+                      <p className="text-sm text-[#6A1B1A]">
+                        {member.number}
+                      </p>
+                    </div>
+
+                    <button className="bg-[#6A1B1A] text-white px-4 py-2 rounded-lg">
+                      Chat
+                    </button>
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
 
           {/* FORM */}
           <div className="bg-white rounded-3xl p-8 shadow-lg border border-yellow-200">
-
             <h2 className="text-3xl font-bold text-[#4A0F0F] mb-6">
               Send Message
             </h2>
 
             <form onSubmit={handleSubmit} className="space-y-5">
+              {/* Department Dropdown */}
+              <select
+                className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:border-[#6A1B1A]"
+                value={form.department}
+                onChange={(e) =>
+                  setForm({ ...form, department: e.target.value })
+                }
+              >
+                {teamContacts.map((member, i) => (
+                  <option key={i}>{member.role}</option>
+                ))}
+              </select>
 
               <input
                 type="text"
                 placeholder="Your Name"
                 required
                 className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:border-[#6A1B1A]"
-                onChange={(e) => setForm({ ...form, name: e.target.value })}
+                onChange={(e) =>
+                  setForm({ ...form, name: e.target.value })
+                }
               />
 
               <input
@@ -141,7 +192,9 @@ Message: ${form.message}`;
                 placeholder="Phone Number"
                 required
                 className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:border-[#6A1B1A]"
-                onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                onChange={(e) =>
+                  setForm({ ...form, phone: e.target.value })
+                }
               />
 
               <textarea
@@ -149,7 +202,9 @@ Message: ${form.message}`;
                 rows="4"
                 required
                 className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:border-[#6A1B1A]"
-                onChange={(e) => setForm({ ...form, message: e.target.value })}
+                onChange={(e) =>
+                  setForm({ ...form, message: e.target.value })
+                }
               ></textarea>
 
               <button
@@ -158,11 +213,8 @@ Message: ${form.message}`;
               >
                 Send on WhatsApp
               </button>
-
             </form>
-
           </div>
-
         </div>
 
         {/* MAP */}
@@ -173,9 +225,7 @@ Message: ${form.message}`;
             loading="lazy"
           ></iframe>
         </div>
-
       </section>
-
     </main>
   );
 }

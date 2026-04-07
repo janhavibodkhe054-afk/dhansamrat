@@ -131,9 +131,9 @@ export default function Footer() {
             </ul>
             <div className="flex gap-4 mt-6">
               {[
-                { icon: <FaFacebook />, link: "https://www.facebook.com/dhansamrat" },
-                { icon: <FaInstagram />, link: "https://www.instagram.com/dhansamrat.in" },
-                { icon: <FaLinkedin />, link: "https://www.linkedin.com/company/dhansamrattoymart" },
+                { icon: <FaFacebook />, link: "https://www.facebook.com/share/1Du2uZM6Sj/" },
+                { icon: <FaInstagram />, link: "https://www.instagram.com/dhansamrat.in?utm_source=qr&igsh=Z3Q2M2drdTlreGw5" },
+                
               ].map((item, i) => (
                 <a
                   key={i}

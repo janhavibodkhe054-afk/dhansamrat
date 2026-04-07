@@ -137,6 +137,39 @@ const stats = [
   { value: "28", label: "States Target" },
 ];
 
+const franchisePlans = [
+  {
+    type: "FOFO Module",
+    subtitle: "Franchise Owned Franchise Operated",
+    format: "Small Format Retail Outlet",
+    area: "100 to 200 sqft",
+    investment: "₹8 to ₹10 Lacs",
+    fees: "No Franchise Fees",
+    royalty: "0",
+    agreement: "5 Years",
+    roi: "18 Months",
+    margins: "45% to 50% on product MRP",
+    support: "Full Backend Support from Company",
+    highlight: "Best for Small Retail Investors",
+    color: "from-[#FFF8E7] to-[#FFE8B3]",
+  },
+  {
+    type: "Master Franchise",
+    subtitle: "City Territory Model",
+    format: "Large Format",
+    area: "800 to 1500 sqft",
+    investment: "₹45 to ₹50 Lacs",
+    fees: "No Franchise Fees",
+    royalty: "0",
+    agreement: "5 Years",
+    roi: "24 Months",
+    margins: "Retail 40–50% | Wholesale 10–12%",
+    support: "Full Backend Support from Company",
+    highlight: "Ideal for City Expansion",
+    color: "from-[#FFF4E6] to-[#FFD8A8]",
+  },
+];
+
 // Decorative SVG shapes
 const Dots = ({ className }) => (
   <svg
@@ -176,6 +209,7 @@ const WaveDivider = ({ fill = "#ffffff" }) => (
     </svg>
   </div>
 );
+
 
 export default function Franchise() {
   return (
@@ -582,6 +616,93 @@ export default function Franchise() {
         </div>
         <div className="absolute -bottom-5 -right-5 w-40 h-40 rounded-full bg-yellow-200 -z-10" />
       </div>
+    </div>
+  </div>
+</section>
+
+{/* ── FRANCHISE MODELS ── */}
+<section className="py-20 bg-gradient-to-br from-[#fffdf7] to-[#fff6e5] relative overflow-hidden">
+  <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-yellow-100 opacity-40 blur-3xl" />
+  <div className="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-[#6D0F1B]/10 blur-3xl" />
+
+  <div className="max-w-7xl mx-auto px-4 relative z-10">
+    <div className="text-center mb-14">
+      <span className="inline-block text-xs font-semibold tracking-widest uppercase text-[#6D0F1B] mb-3">
+        Investment Plans
+      </span>
+
+      <h2
+        className="text-3xl md:text-5xl font-bold text-[#6D0F1B]"
+        style={{ fontFamily: "'Playfair Display', serif" }}
+      >
+        Choose Your Franchise Model
+      </h2>
+
+      <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+        Flexible investment plans designed for every scale of business growth.
+      </p>
+    </div>
+
+    <div className="grid lg:grid-cols-2 gap-8">
+      {franchisePlans.map((plan, i) => (
+        <div
+          key={i}
+          className={`rounded-3xl p-8 shadow-xl border border-yellow-200 bg-gradient-to-br ${plan.color} hover:scale-[1.02] transition duration-300`}
+        >
+          <div className="flex justify-between items-start mb-6">
+            <div>
+              <h3
+                className="text-2xl font-bold text-[#6D0F1B]"
+                style={{ fontFamily: "'Playfair Display', serif" }}
+              >
+                {plan.type}
+              </h3>
+              <p className="text-sm text-[#6D0F1B]/70 mt-1">
+                {plan.subtitle}
+              </p>
+            </div>
+
+            <span className="bg-[#6D0F1B] text-white text-xs px-4 py-2 rounded-full">
+              {plan.highlight}
+            </span>
+          </div>
+
+          <div className="space-y-4">
+            {[
+              ["Module", plan.format],
+              ["Area", plan.area],
+              ["Investment", plan.investment],
+              ["Franchise Fee", plan.fees],
+              ["Royalty", plan.royalty],
+              ["Agreement", plan.agreement],
+              ["ROI", plan.roi],
+              ["Margins", plan.margins],
+              ["Support", plan.support],
+            ].map(([label, value], idx) => (
+              <div
+                key={idx}
+                className="flex justify-between gap-4 border-b border-[#6D0F1B]/10 pb-3"
+              >
+                <span className="font-semibold text-[#6D0F1B]">
+                  {label}
+                </span>
+                <span className="text-gray-700 text-right">
+                  {value}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-8">
+            <a
+              href="#enquire"
+              className="block text-center bg-[#6D0F1B] text-white py-3 rounded-xl font-semibold hover:bg-[#4A0B14] transition"
+            >
+              Apply for {plan.type}
+            </a>
+          </div>
+        </div>
+      ))}
     </div>
   </div>
 </section>
