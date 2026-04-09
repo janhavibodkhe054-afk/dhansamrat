@@ -26,7 +26,7 @@ const founders = [
   {
     name: 'Sachin Gaiki',
     role: 'Co-Founder',
-    image: '/founders/Co-founder.jpeg',
+    image: '/owner2.png',
     fallback:
       'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80',
     initials: 'SG',

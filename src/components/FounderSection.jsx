@@ -4,7 +4,7 @@ const founders = [
   {
     name: "Sachin Shinde",
     role: "Founder & Director",
-    image: "/founders/Founder.jpeg",
+    image: "/owner1.jpeg",
     fallback:
       "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80",
     bio: "Mr. Sachin Shinde established Dhansamrat Toy Mart in 2005 with a mission to make premium-quality toys accessible at affordable prices for every family.",
@@ -19,7 +19,7 @@ const founders = [
   {
     name: "Sachin Gaiki",
     role: "Co-Founder",
-    image: "/founders/Co-founder.jpeg",
+    image: "/owner2.jpeg",
     fallback:
       "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80",
     bio: "As Co-Founder, Sachin Gaiki has been instrumental in scaling operations and strengthening the brand's supply chain and customer experience.",
