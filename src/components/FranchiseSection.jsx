@@ -12,10 +12,10 @@ export default function FranchiseSection() {
   return (
     <section
       className="relative py-16 md:py-24 bg-cover bg-center overflow-hidden"
-      style={{ backgroundImage: "url('/images/franchise1.png')" }}
+      style={{ backgroundImage: "url('/bg1.avif')" }}
     >
       {/* Soft premium overlay */}
-      <div className="absolute inset-0 bg-white/55 backdrop-blur-[1px]"></div>
+      <div className="absolute inset-0 bg-black/55 backdrop-blur-[1px]"></div>
 
       {/* decorative subtle blob */}
       <div className="absolute top-10 right-10 w-60 h-60 bg-[#800020]/5 rounded-full blur-3xl" />
@@ -25,8 +25,8 @@ export default function FranchiseSection() {
           
           {/* LEFT CONTENT */}
           <FadeInSection animation="fade-right">
-            <div className="text-[#3A2D2D]">
-              <span className="inline-block px-4 py-2 rounded-full bg-[#800020]/10 text-[#800020] text-sm font-semibold tracking-[0.2em] uppercase">
+            <div className="text-gray-100">
+              <span className="inline-block px-4 py-2 rounded-full bg-[#800020]/10 text-white text-sm font-semibold tracking-[0.2em] uppercase">
                 Franchise Opportunity
               </span>
 
@@ -35,12 +35,12 @@ export default function FranchiseSection() {
                 style={{ fontFamily: "'Playfair Display', serif" }}
               >
                 Build Your Dream Business with
-                <span className="block text-[#800020] mt-2">
+                <span className="block text-yellow-400 mt-2">
                   Dhansamrat Toy Mart
                 </span>
               </h2>
 
-              <p className="mt-6 text-base md:text-lg text-gray-700 leading-relaxed max-w-xl">
+              <p className="mt-6 text-base md:text-lg text-gray-200 leading-relaxed max-w-xl">
                 Join one of the most trusted toy retail brands and bring
                 joy to families in your city with a proven business model,
                 strong support, and premium product collections.

@@ -62,7 +62,7 @@ export default function AboutSection() {
               {/* Floating Image Card */}
               <div className="rounded-[32px] overflow-hidden shadow-2xl">
                 <img
-                  src="/images/hero-about.jpg"
+                  src="/babytoy.avif"
                   alt="About Dhansamrat"
                   className="w-full h-[450px] object-cover hover:scale-105 transition duration-700"
                 />

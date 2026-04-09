@@ -17,6 +17,7 @@ import {
   FiUsers,
   FiStar,
 } from "react-icons/fi";
+import FranchiseModules from "../components/FranchiseModules";
 
 const weAimTo = [
   {
@@ -139,34 +140,32 @@ const stats = [
 
 const franchisePlans = [
   {
-    type: "FOFO Module",
+    type: "FOFO Model",
     subtitle: "Franchise Owned Franchise Operated",
+    image: "/fofo.png", // 👈 ADD IMAGE HERE
     format: "Small Format Retail Outlet",
-    area: "100 to 200 sqft",
-    investment: "₹8 to ₹10 Lacs",
+    area: "100 – 200 Sqft",
+    investment: "8 – 10 Lacs",
     fees: "No Franchise Fees",
     royalty: "0",
     agreement: "5 Years",
     roi: "18 Months",
-    margins: "45% to 50% on product MRP",
-    support: "Full Backend Support from Company",
-    highlight: "Best for Small Retail Investors",
-    color: "from-[#FFF8E7] to-[#FFE8B3]",
+    margins: "45% – 50%",
+    support: "Full Backend Support",
   },
   {
     type: "Master Franchise",
     subtitle: "City Territory Model",
+    image: "/master.png", // 👈 ADD IMAGE HERE
     format: "Large Format",
-    area: "800 to 1500 sqft",
-    investment: "₹45 to ₹50 Lacs",
+    area: "800 – 1500 Sqft",
+    investment: "25 – 30 Lacs",
     fees: "No Franchise Fees",
     royalty: "0",
     agreement: "5 Years",
     roi: "24 Months",
-    margins: "Retail 40–50% | Wholesale 10–12%",
-    support: "Full Backend Support from Company",
-    highlight: "Ideal for City Expansion",
-    color: "from-[#FFF4E6] to-[#FFD8A8]",
+    margins: "Retail 40–50%, Wholesale 10–12%",
+    support: "Full Backend Support",
   },
 ];
 
@@ -209,7 +208,6 @@ const WaveDivider = ({ fill = "#ffffff" }) => (
     </svg>
   </div>
 );
-
 
 export default function Franchise() {
   return (
@@ -440,81 +438,6 @@ export default function Franchise() {
       </section>
 
       {/* ── WHY CHOOSE US ── */}
-      <section
-  id="why-us"
-  className="bg-white py-16 md:py-24 relative overflow-hidden"
->
-  {/* Decorative dots */}
-  <Dots className="absolute bottom-8 right-8 opacity-20" />
-
-  <div className="max-w-7xl mx-auto px-4">
-    {/* Section header */}
-    <div className="text-center mb-14">
-      <span className="inline-block text-xs font-semibold tracking-widest uppercase text-maroon-600 mb-3">
-        Our Advantages
-      </span>
-      <h2
-        className="text-3xl md:text-4xl font-bold text-black mb-3"
-        style={{ fontFamily: "'Playfair Display', serif" }}
-      >
-        Why Choose Us
-      </h2>
-      <p className="text-black/70 max-w-md mx-auto text-sm">
-        Everything you need to launch and scale a successful toy retail business — under one roof.
-      </p>
-    </div>
-
-    {/* Feature image banner */}
-    <div className="relative rounded-3xl overflow-hidden h-56 mb-12 shadow-lg">
-      <img
-        src="/images/toy-store-interior.jpg"
-        alt="Toy store interior"
-        className="w-full h-full object-cover"
-        onError={(e) => {
-          e.currentTarget.src =
-            "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80";
-        }}
-      />
-      <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-        <p
-          className="text-white text-2xl md:text-4xl font-bold text-center px-4"
-          style={{ fontFamily: "'Playfair Display', serif" }}
-        >
-          11 Reasons to Partner With Us
-        </p>
-      </div>
-    </div>
-
-    {/* Feature cards */}
-    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      {whyChooseUs.map((item, i) => (
-        <div
-          key={i}
-          className="relative bg-white border-2 border-maroon rounded-2xl p-6 hover:scale-105 hover:shadow-xl transition-transform duration-300 group"
-        >
-          {/* Icon circle */}
-          <div
-            className={`w-12 h-12 rounded-full flex items-center justify-center mb-4 text-2xl ${item.color} group-hover:bg-maroon group-hover:text-yellow-400 transition-colors duration-300`}
-          >
-            {item.icon}
-          </div>
-          {/* Card text */}
-          <h3
-            className="text-lg font-bold text-black mb-2"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            {item.title}
-          </h3>
-          <p className="text-black/70 font-semibold text-sm">
-            {item.desc}
-          </p>
-          {/* Decorative bottom bar */}
-          <div className="absolute bottom-0 left-0 w-full h-1 bg-yellow-400 rounded-b-2xl group-hover:h-2 transition-all duration-300"></div>
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
 
       {/* ── STATS BANNER ── */}
       <section className="bg-[#2F4858] py-14 relative overflow-hidden">
@@ -557,306 +480,367 @@ export default function Franchise() {
         </div>
       </section>
 
-      {/* ── VISION PILLARS ── */}
-      <section className="bg-white py-16 md:py-20 relative overflow-hidden">
-  {/* Decorative background circles */}
-  <div className="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-yellow-200 opacity-30 translate-y-1/2 -translate-x-1/3 pointer-events-none" />
-  <div className="absolute top-10 right-10 w-48 h-48 rounded-full bg-maroon/20 opacity-40 pointer-events-none" />
+     
+<section className="py-20 bg-[#fafafa]">
+  <div className="max-w-7xl mx-auto px-4">
 
-  <div className="max-w-7xl mx-auto px-4 relative z-10">
-    <div className="grid md:grid-cols-2 gap-14 items-center">
+    {/* Header */}
+    <div className="mb-12 max-w-2xl">
+      <p className="text-[11px] tracking-[0.2em] text-gray-500 uppercase">
+        Franchise Benefits
+      </p>
 
-      {/* Text */}
-      <div>
-        <span className="inline-block text-xs font-semibold tracking-widest uppercase text-maroon mb-3">
-          Our Core Beliefs
-        </span>
-        <h2
-          className="text-3xl md:text-4xl font-bold text-black mb-5 leading-tight"
-          style={{ fontFamily: "'Playfair Display', serif" }}
-        >
-          Franchise Vision Pillars
-        </h2>
-        <p className="text-black/70 text-base leading-relaxed mb-8">
-          These pillars guide every decision we make — from the products
-          on our shelves to the partners we onboard. They're not just
-          words; they're our operating system.
-        </p>
+      <h2 className="text-3xl md:text-4xl text-gray-900 mt-2 leading-tight">
+        Why Choose Our Franchise
+      </h2>
 
-        <div className="flex flex-wrap gap-3">
-          {visionPillars.map((p, i) => (
-            <span
-              key={i}
-              className={`px-5 py-2.5 rounded-full text-sm font-semibold tracking-wide shadow-md transition-all duration-200 ${
-                // Use maroon pill with yellow text or yellow pill with maroon text
-                p.color === "maroon"
-                  ? "bg-maroon text-yellow-400"
-                  : "bg-yellow-400 text-maroon"
-              }`}
-            >
-              {p.label}
-            </span>
-          ))}
+      <div className="w-12 h-[2px] bg-[#6D0F1B] mt-4"></div>
+    </div>
+
+    {/* Layout */}
+    <div className="grid md:grid-cols-2 gap-12 items-stretch">
+
+      {/* LEFT SIDE */}
+      <div className="space-y-7 text-sm text-gray-700">
+
+        {[
+          {
+            title: "20+ Years Brand Legacy",
+            desc: "A trusted and established brand with strong market experience.",
+          },
+          {
+            title: "No Franchise Fees",
+            desc: "Start your business without paying any upfront franchise charges.",
+          },
+          {
+            title: "No Royalty Model",
+            desc: "Keep more of your profits with zero royalty payments.",
+          },
+          {
+            title: "Minimum Investment – Faster ROI",
+            desc: "Optimized model ensures quick return on investment.",
+          },
+          {
+            title: "Anyone Can Operate",
+            desc: "No prior business experience required. Simple and easy to manage.",
+          },
+          {
+            title: "100% Company Support",
+            desc: "From setup to daily operations, continuous guidance provided.",
+          },
+          {
+            title: "Smooth Supply Chain Management",
+            desc: "Strong backend ensures timely product supply and inventory management.",
+          },
+        ].map((item, i) => (
+          <div key={i} className="flex gap-4 items-start">
+            <div className="mt-1 w-2 h-2 bg-[#6D0F1B] rounded-full"></div>
+            <div>
+              <p className="text-gray-900">{item.title}</p>
+              <p className="text-gray-600 mt-1">{item.desc}</p>
+            </div>
+          </div>
+        ))}
+
+        {/* Training */}
+        <div className="pt-5 border-t border-gray-200">
+          <p className="text-gray-900 mb-2">
+            Complete Training & Guidance
+          </p>
+
+          <div className="grid sm:grid-cols-2 gap-x-8 text-gray-600">
+            <ul className="space-y-1">
+              <li>Product Knowledge Training</li>
+              <li>Store Operations Training</li>
+            </ul>
+            <ul className="space-y-1">
+              <li>SOP (Standard Operating Procedures)</li>
+              <li>Sales & Customer Handling</li>
+            </ul>
+          </div>
         </div>
       </div>
 
-      {/* Image */}
-      <div className="relative">
-        <div className="rounded-3xl overflow-hidden h-[380px] shadow-lg">
+      {/* RIGHT SIDE */}
+      <div className="flex flex-col">
+
+        {/* Image fills full height */}
+        <div className="flex-1 rounded-2xl overflow-hidden border border-gray-200">
           <img
-            src="/images/franchise-vision-pillars.jpg"
-            alt="Our vision and values"
+            src="/img1.jpg"
+            alt="Franchise"
             className="w-full h-full object-cover"
             onError={(e) => {
               e.currentTarget.src =
-                "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80";
+                "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80";
             }}
           />
-          <div className="absolute inset-0 bg-maroon/15" />
         </div>
-        <div className="absolute -bottom-5 -right-5 w-40 h-40 rounded-full bg-yellow-200 -z-10" />
+
+        {/* Highlight (no floating overlap now) */}
+        <div className="mt-4 border border-gray-200 p-4 bg-white">
+          <p className="text-sm text-gray-700">
+            Proven business model with strong returns and complete operational support.
+          </p>
+        </div>
+
       </div>
+
     </div>
   </div>
 </section>
+      {/* ── FRANCHISE MODELS ── */}
+      <section className="py-10 bg-gradient-to-br from-[#fffdf7] to-[#fff6e5] relative overflow-hidden">
 
-{/* ── FRANCHISE MODELS ── */}
-<section className="py-20 bg-gradient-to-br from-[#fffdf7] to-[#fff6e5] relative overflow-hidden">
-  <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-yellow-100 opacity-40 blur-3xl" />
-  <div className="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-[#6D0F1B]/10 blur-3xl" />
+  {/* Background blur */}
+  <div className="absolute top-0 right-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-yellow-100 opacity-40 blur-3xl" />
+  <div className="absolute bottom-0 left-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-[#6D0F1B]/10 blur-3xl" />
 
   <div className="max-w-7xl mx-auto px-4 relative z-10">
-    <div className="text-center mb-14">
-      <span className="inline-block text-xs font-semibold tracking-widest uppercase text-[#6D0F1B] mb-3">
+
+    {/* Header */}
+    <div className="text-center mb-10 md:mb-14">
+      <span className="text-[11px] md:text-xs tracking-widest uppercase text-[#6D0F1B]">
         Investment Plans
       </span>
 
-      <h2
-        className="text-3xl md:text-5xl font-bold text-[#6D0F1B]"
-        style={{ fontFamily: "'Playfair Display', serif" }}
-      >
+      <h2 className="text-2xl md:text-4xl lg:text-5xl text-[#6D0F1B] mt-2 leading-tight">
         Choose Your Franchise Model
       </h2>
 
-      <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+      <p className="text-gray-600 mt-3 max-w-xl mx-auto text-sm md:text-base">
         Flexible investment plans designed for every scale of business growth.
       </p>
     </div>
 
-    <div className="grid lg:grid-cols-2 gap-8">
+    {/* PLAN ROWS */}
+    <div className="space-y-12 md:space-y-16">
+
       {franchisePlans.map((plan, i) => (
         <div
           key={i}
-          className={`rounded-3xl p-8 shadow-xl border border-yellow-200 bg-gradient-to-br ${plan.color} hover:scale-[1.02] transition duration-300`}
+          className="grid md:grid-cols-2 gap-6 md:gap-10 items-center"
         >
-          <div className="flex justify-between items-start mb-6">
-            <div>
-              <h3
-                className="text-2xl font-bold text-[#6D0F1B]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
-              >
+
+          {/* IMAGE */}
+          <div className={`${i % 2 !== 0 ? "md:order-2" : ""}`}>
+            <div className="w-full border border-gray-200 rounded-xl bg-white p-2">
+
+              {/* RESPONSIVE IMAGE WRAPPER */}
+              <div className="w-full aspect-[4/3] flex items-center justify-center">
+                <img
+                  src={plan.image}
+                  alt={plan.type}
+                  className="max-w-full max-h-full object-contain"
+                  onError={(e) => {
+                    e.currentTarget.src =
+                      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80";
+                  }}
+                />
+              </div>
+
+            </div>
+          </div>
+
+          {/* CONTENT */}
+          <div className={`${i % 2 !== 0 ? "md:order-1" : ""}`}>
+
+            <div className="mb-4">
+              <h3 className="text-xl md:text-2xl text-[#6D0F1B] leading-snug">
                 {plan.type}
               </h3>
-              <p className="text-sm text-[#6D0F1B]/70 mt-1">
+              <p className="text-sm text-gray-600 mt-1">
                 {plan.subtitle}
               </p>
             </div>
 
-            <span className="bg-[#6D0F1B] text-white text-xs px-4 py-2 rounded-full">
-              {plan.highlight}
-            </span>
-          </div>
+            <div className="space-y-2">
+              {[
+                ["Module", plan.format],
+                ["Area", plan.area],
+                ["Investment", plan.investment],
+                ["Franchise Fee", plan.fees],
+                ["Royalty", plan.royalty],
+                ["Agreement", plan.agreement],
+                ["ROI", plan.roi],
+                ["Margins", plan.margins],
+                ["Support", plan.support],
+              ].map(([label, value], idx) => (
+                <div
+                  key={idx}
+                  className="flex justify-between gap-4 text-sm border-b border-gray-200 pb-1"
+                >
+                  <span className="text-gray-500">{label}</span>
+                  <span className="text-gray-800 text-right break-words">
+                    {value}
+                  </span>
+                </div>
+              ))}
+            </div>
 
-          <div className="space-y-4">
-            {[
-              ["Module", plan.format],
-              ["Area", plan.area],
-              ["Investment", plan.investment],
-              ["Franchise Fee", plan.fees],
-              ["Royalty", plan.royalty],
-              ["Agreement", plan.agreement],
-              ["ROI", plan.roi],
-              ["Margins", plan.margins],
-              ["Support", plan.support],
-            ].map(([label, value], idx) => (
-              <div
-                key={idx}
-                className="flex justify-between gap-4 border-b border-[#6D0F1B]/10 pb-3"
+            <div className="mt-5">
+              <a
+                href="#enquire"
+                className="inline-block bg-[#6D0F1B] text-white px-5 py-2 text-sm rounded"
               >
-                <span className="font-semibold text-[#6D0F1B]">
-                  {label}
-                </span>
-                <span className="text-gray-700 text-right">
-                  {value}
-                </span>
-              </div>
-            ))}
-          </div>
+                Apply Now
+              </a>
+            </div>
 
-          <div className="mt-8">
-            <a
-              href="#enquire"
-              className="block text-center bg-[#6D0F1B] text-white py-3 rounded-xl font-semibold hover:bg-[#4A0B14] transition"
-            >
-              Apply for {plan.type}
-            </a>
           </div>
         </div>
       ))}
+
     </div>
   </div>
 </section>
-
-      {/* ── SUPPORT STEPS ── */}
-      <SupportSteps />
 
       {/* ── LONG-TERM VISION ── */}
       <section className="bg-gray-100 py-16 md:py-20 relative overflow-hidden">
-  {/* Decorative Circles */}
-  <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-yellow-100/40 pointer-events-none" />
-  <div className="absolute -bottom-20 -right-20 w-72 h-72 rounded-full bg-maroon/20 pointer-events-none" />
+        {/* Decorative Circles */}
+        <div className="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-yellow-100/40 pointer-events-none" />
+        <div className="absolute -bottom-20 -right-20 w-72 h-72 rounded-full bg-maroon/20 pointer-events-none" />
 
-  <div className="max-w-7xl mx-auto px-4 relative z-10">
-    <div className="grid md:grid-cols-2 gap-14 items-center">
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          <div className="grid md:grid-cols-2 gap-14 items-center">
+            {/* Image */}
+            <div className="relative">
+              <div className="rounded-3xl overflow-hidden h-[340px] shadow-xl">
+                <img
+                  src="/images/india-network.jpg"
+                  alt="Pan India network"
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    e.currentTarget.src =
+                      "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80";
+                  }}
+                />
+                <div className="absolute inset-0 bg-maroon/20" />
+              </div>
 
-      {/* Image */}
-      <div className="relative">
-        <div className="rounded-3xl overflow-hidden h-[340px] shadow-xl">
-          <img
-            src="/images/india-network.jpg"
-            alt="Pan India network"
-            className="w-full h-full object-cover"
-            onError={(e) => {
-              e.currentTarget.src =
-                "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80";
-            }}
-          />
-          <div className="absolute inset-0 bg-maroon/20" />
-        </div>
+              {/* Floating Badge */}
+              <div className="absolute bottom-5 left-5 bg-yellow-400/90 rounded-2xl px-4 py-3 flex items-center gap-3 shadow-lg">
+                <span className="w-2.5 h-2.5 rounded-full bg-maroon animate-pulse" />
+                <span className="text-black font-semibold text-sm">
+                  Expanding Pan-India
+                </span>
+              </div>
+            </div>
 
-        {/* Floating Badge */}
-        <div className="absolute bottom-5 left-5 bg-yellow-400/90 rounded-2xl px-4 py-3 flex items-center gap-3 shadow-lg">
-          <span className="w-2.5 h-2.5 rounded-full bg-maroon animate-pulse" />
-          <span className="text-black font-semibold text-sm">Expanding Pan-India</span>
-        </div>
-      </div>
-
-      {/* Text */}
-      <div className="text-center md:text-left">
-        <span className="inline-block text-xs font-semibold tracking-widest uppercase text-maroon mb-3">
-          The Big Picture
-        </span>
-        <h2
-          className="text-3xl md:text-4xl font-bold text-black mb-5 leading-tight"
-          style={{ fontFamily: "'Playfair Display', serif" }}
-        >
-          Long-term Vision
-        </h2>
-        <p className="text-black/70 leading-relaxed text-base">
-          We are building a pan-India network of Dhansamrat Toy Mart stores
-          that uphold quality, affordability, and trust. Every new franchise
-          partner strengthens our community and brings more smiles to
-          families across every corner of India.
-        </p>
-
-        {/* Mini milestone cards */}
-        <div className="grid grid-cols-2 gap-4 mt-8">
-          {[
-            { label: "Mumbai", sub: "Where it began" },
-            { label: "Pan India", sub: "Where we're going" },
-            { label: "Trusted Brand", sub: "Built since 2005" },
-            { label: "Your City Next", sub: "Franchise now open" },
-          ].map((m, i) => (
-            <div
-              key={i}
-              className="bg-maroon/5 hover:bg-maroon/10 transition p-4 rounded-xl shadow-md border border-maroon/20"
-            >
-              <p
-                className="font-bold text-maroon text-sm mb-1"
+            {/* Text */}
+            <div className="text-center md:text-left">
+              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-maroon mb-3">
+                The Big Picture
+              </span>
+              <h2
+                className="text-3xl md:text-4xl font-bold text-black mb-5 leading-tight"
                 style={{ fontFamily: "'Playfair Display', serif" }}
               >
-                {m.label}
+                Long-term Vision
+              </h2>
+              <p className="text-black/70 leading-relaxed text-base">
+                We are building a pan-India network of Dhansamrat Toy Mart
+                stores that uphold quality, affordability, and trust. Every new
+                franchise partner strengthens our community and brings more
+                smiles to families across every corner of India.
               </p>
-              <p className="text-black/50 text-xs">{m.sub}</p>
-            </div>
-          ))}
-        </div>
-      </div>
 
-    </div>
-  </div>
-</section>
+              {/* Mini milestone cards */}
+              <div className="grid grid-cols-2 gap-4 mt-8">
+                {[
+                  { label: "Mumbai", sub: "Where it began" },
+                  { label: "Pan India", sub: "Where we're going" },
+                  { label: "Trusted Brand", sub: "Built since 2005" },
+                  { label: "Your City Next", sub: "Franchise now open" },
+                ].map((m, i) => (
+                  <div
+                    key={i}
+                    className="bg-maroon/5 hover:bg-maroon/10 transition p-4 rounded-xl shadow-md border border-maroon/20"
+                  >
+                    <p
+                      className="font-bold text-maroon text-sm mb-1"
+                      style={{ fontFamily: "'Playfair Display', serif" }}
+                    >
+                      {m.label}
+                    </p>
+                    <p className="text-black/50 text-xs">{m.sub}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* ── ENQUIRE ── */}
       <section
-  id="enquire"
-  className="relative overflow-hidden py-16 md:py-24 bg-gradient-to-br from-maroon/90 via-yellow-50/40 to-yellow-100"
->
-  {/* Decorative floating shapes */}
-  <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-yellow-200/40 pointer-events-none animate-pulse-slow" />
-  <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-maroon/20 pointer-events-none" />
-  <Dots className="absolute top-10 left-10 opacity-20" />
+        id="enquire"
+        className="relative overflow-hidden py-16 md:py-24 bg-gradient-to-br from-maroon/90 via-yellow-50/40 to-yellow-100"
+      >
+        {/* Decorative floating shapes */}
+        <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-yellow-200/40 pointer-events-none animate-pulse-slow" />
+        <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-maroon/20 pointer-events-none" />
+        <Dots className="absolute top-10 left-10 opacity-20" />
 
-  <div className="max-w-7xl mx-auto px-4 relative z-10">
-    <div className="grid lg:grid-cols-2 gap-14 items-start">
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-14 items-start">
+            {/* Left info panel */}
+            <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 shadow-xl">
+              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-yellow-400 mb-3">
+                Get in Touch
+              </span>
+              <h2
+                className="text-3xl md:text-4xl font-bold text-black mb-4 leading-tight"
+                style={{ fontFamily: "'Playfair Display', serif" }}
+              >
+                Enquire About <br /> Franchise
+              </h2>
+              <p className="text-black/70 text-base mb-6 leading-relaxed">
+                Fill in the form and we&apos;ll get back to you with details on
+                investment, support, and next steps. Your journey to business
+                ownership starts here.
+              </p>
 
-      {/* Left info panel */}
-      <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 shadow-xl">
-        <span className="inline-block text-xs font-semibold tracking-widest uppercase text-yellow-400 mb-3">
-          Get in Touch
-        </span>
-        <h2
-          className="text-3xl md:text-4xl font-bold text-black mb-4 leading-tight"
-          style={{ fontFamily: "'Playfair Display', serif" }}
-        >
-          Enquire About <br /> Franchise
-        </h2>
-        <p className="text-black/70 text-base mb-6 leading-relaxed">
-          Fill in the form and we&apos;ll get back to you with details on investment,
-          support, and next steps. Your journey to business ownership starts here.
-        </p>
-
-        {/* What to expect */}
-        <div className="bg-yellow-100/80 rounded-2xl p-6 mb-6 shadow-lg border border-yellow-300">
-          <p className="text-xs font-semibold tracking-widest uppercase text-maroon mb-4">
-            What happens next
-          </p>
-          <div className="flex flex-col gap-3">
-            {[
-              "We review your application within 48 hours",
-              "Our team reaches out for an intro call",
-              "You receive the full franchise kit",
-              "Site visit and final onboarding",
-            ].map((step, i) => (
-              <div key={i} className="flex items-center gap-3">
-                <span className="w-6 h-6 rounded-full bg-maroon text-white text-xs font-bold flex items-center justify-center flex-shrink-0">
-                  {i + 1}
-                </span>
-                <p className="text-black text-sm font-medium">{step}</p>
+              {/* What to expect */}
+              <div className="bg-yellow-100/80 rounded-2xl p-6 mb-6 shadow-lg border border-yellow-300">
+                <p className="text-xs font-semibold tracking-widest uppercase text-maroon mb-4">
+                  What happens next
+                </p>
+                <div className="flex flex-col gap-3">
+                  {[
+                    "We review your application within 48 hours",
+                    "Our team reaches out for an intro call",
+                    "You receive the full franchise kit",
+                    "Site visit and final onboarding",
+                  ].map((step, i) => (
+                    <div key={i} className="flex items-center gap-3">
+                      <span className="w-6 h-6 rounded-full bg-maroon text-white text-xs font-bold flex items-center justify-center flex-shrink-0">
+                        {i + 1}
+                      </span>
+                      <p className="text-black text-sm font-medium">{step}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
-            ))}
+
+              <Link
+                to="/contact"
+                className="text-yellow-400 font-semibold hover:underline text-sm"
+              >
+                Or contact us directly →
+              </Link>
+            </div>
+
+            {/* Right form */}
+            <div className="bg-maroon/10 backdrop-blur-md rounded-3xl p-8 shadow-xl border border-maroon/20">
+              <ContactForm
+                inputClassName="rounded-lg border border-maroon/40 focus:ring-yellow-400 focus:border-yellow-400"
+                buttonClassName="bg-[#800000] text-white hover:bg-yellow-400 hover:text-black font-semibold py-3 px-6 rounded-lg transition-all"
+              />
+            </div>
           </div>
         </div>
-
-        <Link
-          to="/contact"
-          className="text-yellow-400 font-semibold hover:underline text-sm"
-        >
-          Or contact us directly →
-        </Link>
-      </div>
-
-      {/* Right form */}
-      <div className="bg-maroon/10 backdrop-blur-md rounded-3xl p-8 shadow-xl border border-maroon/20">
-        <ContactForm
-          inputClassName="rounded-lg border border-maroon/40 focus:ring-yellow-400 focus:border-yellow-400"
-          buttonClassName="bg-[#800000] text-white hover:bg-yellow-400 hover:text-black font-semibold py-3 px-6 rounded-lg transition-all"
-        />
-      </div>
-
-    </div>
-  </div>
-</section>
+      </section>
 
       <style>{`@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap');`}</style>
     </main>

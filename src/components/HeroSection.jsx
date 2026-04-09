@@ -40,7 +40,7 @@ export default function HeroSection() {
         }}
         className="absolute inset-0 bg-cover bg-center md:hidden"
         style={{
-          backgroundImage: "url('/images/toy-hero-mobile.png')",
+          backgroundImage: "url('/images/toy1.png')",
         }}
       />
 

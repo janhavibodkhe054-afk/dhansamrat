@@ -100,25 +100,25 @@ const highlights = [
     icon: "🎓",
     label: "Educational",
     count: "80+ products",
-    color: "bg-yellow-100 text-maroon",
+    color: "bg-white text-maroon border border-yellow-700",
   },
   {
     icon: "🎨",
     label: "Creative",
     count: "60+ products",
-    color: "bg-yellow-200 text-maroon",
+    color: "bg-white text-maroon border border-yellow-700",
   },
   {
     icon: "🎁",
     label: "Return Gifts",
     count: "40+ options",
-    color: "bg-yellow-300 text-maroon",
+    color: "bg-white text-maroon border border-yellow-700",
   },
   {
     icon: "🧩",
     label: "Puzzles",
     count: "50+ varieties",
-    color: "bg-yellow-50 text-maroon",
+    color: "bg-white text-maroon border border-yellow-700",
   },
 ];
 
@@ -185,7 +185,7 @@ export default function Products() {
             <span className="text-yellow-400">Every Child</span>.<br />
             Every Age.
           </h1>
-          <p className="text-white/80 text-base md:text-lg max-w-2xl mb-6">
+          <p className="text-white/100 text-base md:text-lg max-w-2xl mb-6">
             From educational toys to trending collections — explore a world of
             safe, joyful, and thoughtfully chosen play for children across
             India.

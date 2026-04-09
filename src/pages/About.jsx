@@ -46,8 +46,8 @@ export default function About() {
             </h2>
 
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Our foundation is built on trust, joy, innovation and
-              meaningful experiences for every family.
+              Our foundation is built on trust, joy, innovation and meaningful
+              experiences for every family.
             </p>
           </motion.div>
 
@@ -64,9 +64,7 @@ export default function About() {
               >
                 <div className="text-4xl">{item.icon}</div>
 
-                <h3 className="mt-4 text-[#2B1B1B] text-base">
-                  {item.title}
-                </h3>
+                <h3 className="mt-4 text-[#2B1B1B] text-base">{item.title}</h3>
               </motion.div>
             ))}
           </div>
@@ -74,46 +72,76 @@ export default function About() {
       </section>
 
       {/* Story Journey Section */}
-      <section className="relative py-24 bg-[#111111] text-white overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#800020]/10 via-transparent to-[#F4C542]/5" />
+      <section
+        className="relative py-10 text-white overflow-hidden bg-cover bg-center"
+        style={{
+          backgroundImage: "url('/bg1.avif')", // 👉 replace with your image
+        }}
+      >
+        {/* DARK OVERLAY (important for readability) */}
+        <div className="absolute inset-0 bg-black/70" />
+
+        {/* GRADIENT ACCENT */}
+        <div className="absolute inset-0 bg-gradient-to-br from-[#800020]/20 via-transparent to-[#F4C542]/10" />
 
         <div className="relative max-w-6xl mx-auto px-4">
+          {/* HEADER */}
           <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             className="text-center"
           >
-            <p className="text-sm uppercase tracking-[0.3em] text-[#F4C542] font-semibold">
+            <p className="text-sm uppercase tracking-[0.3em] text-[#F4C542]">
               Our Journey
             </p>
 
             <h2
-              className="mt-4 text-4xl md:text-5xl font-bold"
+              className="mt-4 text-4xl md:text-5xl"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
               From One Store to
-              <br />
-              A Growing Legacy
+              <br />A Growing Legacy
             </h2>
           </motion.div>
 
-          {/* timeline */}
+          {/* TIMELINE */}
           <div className="mt-16 relative">
-            <div className="absolute left-1/2 top-0 bottom-0 w-[2px] bg-white/10 -translate-x-1/2" />
+            {/* center line */}
+            <div className="absolute left-1/2 top-0 bottom-0 w-[1px] bg-white/20 -translate-x-1/2" />
 
             {[
               {
                 year: "2005",
-                text: "Started our journey in Mumbai with a dream to make quality toys accessible.",
+                text: "Started our journey in Mumbai with a vision to make quality toys accessible to every family. Built on trust, passion, and a deep understanding of customer needs.",
+              },
+              {
+                year: "2008",
+                text: "Established a strong local presence by building lasting relationships with customers and focusing on consistent product quality and service.",
+              },
+              {
+                year: "2012",
+                text: "Expanded product categories to include educational toys, games, and lifestyle products, becoming a one-stop destination for families.",
               },
               {
                 year: "2015",
-                text: "Expanded product range and became a trusted family destination.",
+                text: "Strengthened brand identity and streamlined operations, gaining recognition as a trusted and reliable retail brand.",
+              },
+              {
+                year: "2018",
+                text: "Introduced modern retail practices and improved store experience to match evolving customer expectations.",
+              },
+              {
+                year: "2020",
+                text: "Adapted to changing market conditions with improved supply chain systems and customer-focused strategies.",
+              },
+              {
+                year: "2022",
+                text: "Achieved consistent growth and built a scalable business model ready for expansion beyond a single location.",
               },
               {
                 year: "2025",
-                text: "Growing across India through franchise partnerships.",
+                text: "Launched franchise model to expand across India, empowering entrepreneurs to grow with a proven and profitable business system.",
               },
             ].map((item, i) => (
               <motion.div
@@ -125,9 +153,11 @@ export default function About() {
                   i % 2 === 0 ? "justify-start" : "justify-end"
                 } mb-12`}
               >
-                <div className="w-full md:w-[45%] bg-white/10 backdrop-blur-xl rounded-[28px] p-6 border border-white/10 shadow-xl">
-                  <p className="text-[#F4C542] font-bold">{item.year}</p>
-                  <p className="mt-2 text-white/80">{item.text}</p>
+                <div className="w-full md:w-[45%] bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/10">
+                  <p className="text-[#F4C542] text-sm">{item.year}</p>
+                  <p className="mt-2 text-white/80 text-sm leading-relaxed">
+                    {item.text}
+                  </p>
                 </div>
               </motion.div>
             ))}
@@ -154,8 +184,8 @@ export default function About() {
             </h2>
 
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Join our expanding network and bring joy, creativity and
-              premium toy experiences to your city.
+              Join our expanding network and bring joy, creativity and premium
+              toy experiences to your city.
             </p>
 
             <Link
