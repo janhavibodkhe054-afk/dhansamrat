@@ -133,7 +133,7 @@ const visionPillars = [
 
 const stats = [
   { value: "20+", label: "Years of Trust" },
-  { value: "500+", label: "Happy Families" },
+  { value: "500000+", label: "Happy Families" },
   { value: "₹Low", label: "Investment Required" },
   { value: "28", label: "States Target" },
 ];
@@ -262,12 +262,7 @@ export default function Franchise() {
                 Apply for Franchise
               </a>
 
-              <a
-                href="#why-us"
-                className="border border-[#F4C430] text-[#F4C430] px-7 py-3.5 rounded-full font-semibold text-sm hover:bg-[#F4C430]/10 transition-colors"
-              >
-                Learn More
-              </a>
+              
             </div>
           </div>
 
@@ -304,7 +299,7 @@ export default function Franchise() {
                 className="text-2xl font-bold text-[#6D0F1B]"
                 style={{ fontFamily: "'Playfair Display', serif" }}
               >
-                500+
+                500000+
               </p>
               <p className="text-xs text-[#4A0B14] mt-0.5 uppercase tracking-wide font-semibold">
                 Happy Families
@@ -480,158 +475,91 @@ export default function Franchise() {
         </div>
       </section>
 
-     
-<section className="py-20 bg-[#fafafa]">
-  <div className="max-w-7xl mx-auto px-4">
+      <section className="py-20 bg-[#fafafa]">
+        <div className="max-w-7xl mx-auto px-4">
+          {/* Header */}
+          <div className="mb-12 max-w-2xl">
+            <p className="text-[11px] tracking-[0.2em] text-gray-500 uppercase">
+              Franchise Benefits
+            </p>
 
-    {/* Header */}
-    <div className="mb-12 max-w-2xl">
-      <p className="text-[11px] tracking-[0.2em] text-gray-500 uppercase">
-        Franchise Benefits
-      </p>
+            <h2 className="text-3xl md:text-4xl text-gray-900 mt-2 leading-tight">
+              Why Choose Our Franchise
+            </h2>
 
-      <h2 className="text-3xl md:text-4xl text-gray-900 mt-2 leading-tight">
-        Why Choose Our Franchise
-      </h2>
+            <div className="w-12 h-[2px] bg-[#6D0F1B] mt-4"></div>
+          </div>
 
-      <div className="w-12 h-[2px] bg-[#6D0F1B] mt-4"></div>
-    </div>
+          {/* Layout */}
+          <div className="grid md:grid-cols-2 gap-12 items-stretch">
+            {/* LEFT SIDE */}
+            <div className="space-y-7 text-sm text-gray-700">
+              {[
+                {
+                  title: "20+ Years Brand Legacy",
+                  desc: "A trusted and established brand with strong market experience.",
+                },
+                {
+                  title: "No Franchise Fees",
+                  desc: "Start your business without paying any upfront franchise charges.",
+                },
+                {
+                  title: "No Royalty Model",
+                  desc: "Keep more of your profits with zero royalty payments.",
+                },
+                {
+                  title: "Minimum Investment – Faster ROI",
+                  desc: "Optimized model ensures quick return on investment.",
+                },
+                {
+                  title: "Anyone Can Operate",
+                  desc: "No prior business experience required. Simple and easy to manage.",
+                },
+                {
+                  title: "100% Company Support",
+                  desc: "From setup to daily operations, continuous guidance provided.",
+                },
+                {
+                  title: "Smooth Supply Chain Management",
+                  desc: "Strong backend ensures timely product supply and inventory management.",
+                },
+              ].map((item, i) => (
+                <div key={i} className="flex gap-4 items-start">
+                  <div className="mt-1 w-2 h-2 bg-[#6D0F1B] rounded-full"></div>
+                  <div>
+                    <p className="text-gray-900">{item.title}</p>
+                    <p className="text-gray-600 mt-1">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
 
-    {/* Layout */}
-    <div className="grid md:grid-cols-2 gap-12 items-stretch">
+              {/* Training */}
+              <div className="pt-5 border-t border-gray-200">
+                <p className="text-gray-900 mb-2">
+                  Complete Training & Guidance
+                </p>
 
-      {/* LEFT SIDE */}
-      <div className="space-y-7 text-sm text-gray-700">
-
-        {[
-          {
-            title: "20+ Years Brand Legacy",
-            desc: "A trusted and established brand with strong market experience.",
-          },
-          {
-            title: "No Franchise Fees",
-            desc: "Start your business without paying any upfront franchise charges.",
-          },
-          {
-            title: "No Royalty Model",
-            desc: "Keep more of your profits with zero royalty payments.",
-          },
-          {
-            title: "Minimum Investment – Faster ROI",
-            desc: "Optimized model ensures quick return on investment.",
-          },
-          {
-            title: "Anyone Can Operate",
-            desc: "No prior business experience required. Simple and easy to manage.",
-          },
-          {
-            title: "100% Company Support",
-            desc: "From setup to daily operations, continuous guidance provided.",
-          },
-          {
-            title: "Smooth Supply Chain Management",
-            desc: "Strong backend ensures timely product supply and inventory management.",
-          },
-        ].map((item, i) => (
-          <div key={i} className="flex gap-4 items-start">
-            <div className="mt-1 w-2 h-2 bg-[#6D0F1B] rounded-full"></div>
-            <div>
-              <p className="text-gray-900">{item.title}</p>
-              <p className="text-gray-600 mt-1">{item.desc}</p>
+                <div className="grid sm:grid-cols-2 gap-x-8 text-gray-600">
+                  <ul className="space-y-1">
+                    <li>Product Knowledge Training</li>
+                    <li>Store Operations Training</li>
+                  </ul>
+                  <ul className="space-y-1">
+                    <li>SOP (Standard Operating Procedures)</li>
+                    <li>Sales & Customer Handling</li>
+                  </ul>
+                </div>
+              </div>
             </div>
-          </div>
-        ))}
 
-        {/* Training */}
-        <div className="pt-5 border-t border-gray-200">
-          <p className="text-gray-900 mb-2">
-            Complete Training & Guidance
-          </p>
-
-          <div className="grid sm:grid-cols-2 gap-x-8 text-gray-600">
-            <ul className="space-y-1">
-              <li>Product Knowledge Training</li>
-              <li>Store Operations Training</li>
-            </ul>
-            <ul className="space-y-1">
-              <li>SOP (Standard Operating Procedures)</li>
-              <li>Sales & Customer Handling</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      {/* RIGHT SIDE */}
-      <div className="flex flex-col">
-
-        {/* Image fills full height */}
-        <div className="flex-1 rounded-2xl overflow-hidden border border-gray-200">
-          <img
-            src="/img1.jpg"
-            alt="Franchise"
-            className="w-full h-full object-cover"
-            onError={(e) => {
-              e.currentTarget.src =
-                "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80";
-            }}
-          />
-        </div>
-
-        {/* Highlight (no floating overlap now) */}
-        <div className="mt-4 border border-gray-200 p-4 bg-white">
-          <p className="text-sm text-gray-700">
-            Proven business model with strong returns and complete operational support.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-      {/* ── FRANCHISE MODELS ── */}
-      <section className="py-10 bg-gradient-to-br from-[#fffdf7] to-[#fff6e5] relative overflow-hidden">
-
-  {/* Background blur */}
-  <div className="absolute top-0 right-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-yellow-100 opacity-40 blur-3xl" />
-  <div className="absolute bottom-0 left-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-[#6D0F1B]/10 blur-3xl" />
-
-  <div className="max-w-7xl mx-auto px-4 relative z-10">
-
-    {/* Header */}
-    <div className="text-center mb-10 md:mb-14">
-      <span className="text-[11px] md:text-xs tracking-widest uppercase text-[#6D0F1B]">
-        Investment Plans
-      </span>
-
-      <h2 className="text-2xl md:text-4xl lg:text-5xl text-[#6D0F1B] mt-2 leading-tight">
-        Choose Your Franchise Model
-      </h2>
-
-      <p className="text-gray-600 mt-3 max-w-xl mx-auto text-sm md:text-base">
-        Flexible investment plans designed for every scale of business growth.
-      </p>
-    </div>
-
-    {/* PLAN ROWS */}
-    <div className="space-y-12 md:space-y-16">
-
-      {franchisePlans.map((plan, i) => (
-        <div
-          key={i}
-          className="grid md:grid-cols-2 gap-6 md:gap-10 items-center"
-        >
-
-          {/* IMAGE */}
-          <div className={`${i % 2 !== 0 ? "md:order-2" : ""}`}>
-            <div className="w-full border border-gray-200 rounded-xl bg-white p-2">
-
-              {/* RESPONSIVE IMAGE WRAPPER */}
-              <div className="w-full aspect-[4/3] flex items-center justify-center">
+            {/* RIGHT SIDE */}
+            <div className="flex flex-col">
+              {/* Image fills full height */}
+              <div className="flex-1 rounded-2xl overflow-hidden border border-gray-200">
                 <img
-                  src={plan.image}
-                  alt={plan.type}
-                  className="max-w-full max-h-full object-contain"
+                  src="/img1.jpg"
+                  alt="Franchise"
+                  className="w-full h-full object-cover"
                   onError={(e) => {
                     e.currentTarget.src =
                       "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200&q=80";
@@ -639,61 +567,134 @@ export default function Franchise() {
                 />
               </div>
 
+              {/* Highlight (no floating overlap now) */}
+              <div className="mt-4 border border-gray-200 p-4 bg-white">
+                <p className="text-sm text-gray-700">
+                  Proven business model with strong returns and complete
+                  operational support.
+                </p>
+              </div>
             </div>
-          </div>
-
-          {/* CONTENT */}
-          <div className={`${i % 2 !== 0 ? "md:order-1" : ""}`}>
-
-            <div className="mb-4">
-              <h3 className="text-xl md:text-2xl text-[#6D0F1B] leading-snug">
-                {plan.type}
-              </h3>
-              <p className="text-sm text-gray-600 mt-1">
-                {plan.subtitle}
-              </p>
-            </div>
-
-            <div className="space-y-2">
-              {[
-                ["Module", plan.format],
-                ["Area", plan.area],
-                ["Investment", plan.investment],
-                ["Franchise Fee", plan.fees],
-                ["Royalty", plan.royalty],
-                ["Agreement", plan.agreement],
-                ["ROI", plan.roi],
-                ["Margins", plan.margins],
-                ["Support", plan.support],
-              ].map(([label, value], idx) => (
-                <div
-                  key={idx}
-                  className="flex justify-between gap-4 text-sm border-b border-gray-200 pb-1"
-                >
-                  <span className="text-gray-500">{label}</span>
-                  <span className="text-gray-800 text-right break-words">
-                    {value}
-                  </span>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-5">
-              <a
-                href="#enquire"
-                className="inline-block bg-[#6D0F1B] text-white px-5 py-2 text-sm rounded"
-              >
-                Apply Now
-              </a>
-            </div>
-
           </div>
         </div>
-      ))}
+      </section>
+      {/* ── FRANCHISE MODELS ── */}
+      <section className="py-10 bg-gradient-to-br from-[#fffdf7] to-[#fff6e5] relative overflow-hidden">
+        {/* Background blur */}
+        <div className="absolute top-0 right-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-yellow-100 opacity-40 blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-72 h-72 md:w-80 md:h-80 rounded-full bg-[#6D0F1B]/10 blur-3xl" />
 
-    </div>
-  </div>
-</section>
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          {/* Header */}
+          <div className="text-center mb-10 md:mb-14">
+            <span className="text-[11px] md:text-xs tracking-widest uppercase text-[#6D0F1B]">
+              Investment Plans
+            </span>
+
+            <h2 className="text-2xl md:text-4xl lg:text-5xl text-[#6D0F1B] mt-2 leading-tight">
+              Choose Your Franchise Model
+            </h2>
+
+            <p className="text-gray-600 mt-3 max-w-xl mx-auto text-sm md:text-base">
+              Flexible investment plans designed for every scale of business
+              growth.
+            </p>
+          </div>
+
+          {/* COMPARISON GRID */}
+          <div className="grid md:grid-cols-2 gap-6 md:gap-10">
+            {/* MASTER FRANCHISE - LEFT */}
+            <div className="border border-gray-200 rounded-xl bg-white p-5 md:p-6">
+              <div className="mb-4">
+                <h3 className="text-xl md:text-2xl text-[#6D0F1B]">
+                  Master Franchise
+                </h3>
+                <p className="text-sm text-gray-600 mt-1">
+                  Large-scale ownership with regional control
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                {[
+                  ["Module", "Multi Outlet Model"],
+                  ["Area", "1000–3000 sq.ft"],
+                  ["Investment", "₹25L – ₹50L"],
+                  ["Franchise Fee", "High"],
+                  ["Royalty", "Low / Negotiable"],
+                  ["Agreement", "5–10 Years"],
+                  ["ROI", "18–24 Months"],
+                  ["Margins", "High"],
+                  ["Support", "Full Business + Expansion Support"],
+                ].map(([label, value], idx) => (
+                  <div
+                    key={idx}
+                    className="flex justify-between gap-4 text-sm border-b border-gray-200 pb-1"
+                  >
+                    <span className="text-gray-500">{label}</span>
+                    <span className="text-gray-800 text-right break-words">
+                      {value}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-5">
+                <a
+                  href="#enquire"
+                  className="inline-block bg-[#6D0F1B] text-white px-5 py-2 text-sm rounded"
+                >
+                  Apply Now
+                </a>
+              </div>
+            </div>
+
+            {/* FOFO MODEL - RIGHT */}
+            <div className="border border-gray-200 rounded-xl bg-white p-5 md:p-6">
+              <div className="mb-4">
+                <h3 className="text-xl md:text-2xl text-[#6D0F1B]">
+                  FOFO Model
+                </h3>
+                <p className="text-sm text-gray-600 mt-1">
+                  Franchise Owned Franchise Operated model
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                {[
+                  ["Module", "Single Outlet"],
+                  ["Area", "300–800 sq.ft"],
+                  ["Investment", "₹8L – ₹15L"],
+                  ["Franchise Fee", "Moderate"],
+                  ["Royalty", "Fixed %"],
+                  ["Agreement", "3–5 Years"],
+                  ["ROI", "12–18 Months"],
+                  ["Margins", "Medium"],
+                  ["Support", "Setup + Marketing Support"],
+                ].map(([label, value], idx) => (
+                  <div
+                    key={idx}
+                    className="flex justify-between gap-4 text-sm border-b border-gray-200 pb-1"
+                  >
+                    <span className="text-gray-500">{label}</span>
+                    <span className="text-gray-800 text-right break-words">
+                      {value}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-5">
+                <a
+                  href="#enquire"
+                  className="inline-block bg-[#6D0F1B] text-white px-5 py-2 text-sm rounded"
+                >
+                  Apply Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* ── LONG-TERM VISION ── */}
       <section className="bg-gray-100 py-16 md:py-20 relative overflow-hidden">

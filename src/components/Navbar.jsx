@@ -23,7 +23,6 @@ const socialLinks = [
     icon: <FaInstagram />,
     href: "https://www.instagram.com/dhansamrat.in?utm_source=qr&igsh=Z3Q2M2drdTlreGw5",
   },
-  
 ];
 
 export default function Navbar() {
@@ -45,16 +44,24 @@ export default function Navbar() {
             : "bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div className="max-w-[95%] mx-auto px-2 sm:px-3 lg:px-4">
           <div className="flex items-center justify-between h-16 md:h-20">
-            
             {/* Logo */}
-            <Link to="/" className="shrink-0">
+            <Link to="/" className="shrink-0 flex items-center">
               <img
-                src="/images/logo.png"
+                src="/Logo1.png"
                 alt="Dhansamrat Toy Mart"
-                className="h-12 sm:h-14 md:h-16 w-auto object-contain"
+                className="h-20 sm:h-20 md:h-28 w-auto object-contain"
               />
+
+              <div className="leading-tight">
+                <h1 className="text-[#6D0F1B] text-base sm:text-lg md:text-xl font-semibold">
+                  Dhansamrat Toy Mart
+                </h1>
+                <p className="text-[10px] sm:text-xs text-gray-500 tracking-wide">
+                  Trusted Toy Destination
+                </p>
+              </div>
             </Link>
 
             {/* Desktop Nav */}
