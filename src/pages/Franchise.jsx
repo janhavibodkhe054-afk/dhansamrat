@@ -623,7 +623,7 @@ export default function Franchise() {
                   ["Royalty", "0"],
                   ["Agreement", "5 Years"],
                   ["ROI", "24 Months"],
-                  ["Margins", "Retail $0 to %0%, Wholesale 10–12%"],
+                  ["Margins", "Retail 40 to 50%, Wholesale 10–12%"],
                   ["Support", "Full Backend Support From Company"],
                 ].map(([label, value], idx) => (
                   <div
