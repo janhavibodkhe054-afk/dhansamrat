@@ -5,18 +5,18 @@ const contactInfo = [
  
   { icon: "✉️", label: "Email", value: "sales@dhansamrat.com" },
   
-  {
-    icon: "📍",
-    label: "Address",
-    value: "Shop No. 266, Abdul Rahman Street, Mumbai – 400003",
-  },
+ {
+  icon: "📍",
+  label: "Address",
+  value: `Dhansamrat Marketing Pvt Ltd, Office no 4 bilding no 279/281. Abdul rehaman street mumbai 03`,
+},
 ];
 
 const teamContacts = [
-  { role: "Sales Team 1", number: "+91 99875 57174" },
-  { role: "Sales Team 2", number: "+91 98765 43210" },
-  { role: "Sales Team 3", number: "+91 97654 32109" },
-  { role: "Support Team", number: "+91 91234 56789" },
+  { role: "Sales Team 1", number: "+91 9987557174" },
+  { role: "Sales Team 2", number: "+91 9987257174" },
+  { role: "Sales Team 3", number: "+91 9372467174" },
+  { role: "Support Team", number: "+91 9987467174" },
 ];
 
 export default function Contact() {
@@ -220,7 +220,7 @@ Message: ${form.message}`;
         {/* MAP */}
         <div className="mt-12 w-full rounded-3xl overflow-hidden shadow-lg border border-yellow-200">
           <iframe
-            src="https://www.google.com/maps?q=Abdul%20Rehman%20Street%20Mumbai&output=embed"
+            src="https://www.google.com/maps?q=Abdul+Rehman+Street,+Masjid+Bunder,+Mumbai+400003&output=embed"
             className="w-full h-80 border-0"
             loading="lazy"
           ></iframe>
