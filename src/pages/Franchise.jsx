@@ -617,14 +617,14 @@ export default function Franchise() {
               <div className="space-y-2">
                 {[
                   ["Module", "Multi Outlet Model"],
-                  ["Area", "1000–3000 sq.ft"],
-                  ["Investment", "₹25L – ₹50L"],
-                  ["Franchise Fee", "High"],
-                  ["Royalty", "Low / Negotiable"],
-                  ["Agreement", "5–10 Years"],
-                  ["ROI", "18–24 Months"],
-                  ["Margins", "High"],
-                  ["Support", "Full Business + Expansion Support"],
+                  ["Area", "800–1500 sq.ft"],
+                  ["Investment", "₹45L – ₹50L"],
+                  ["Franchise Fee", "No Franchise Fees"],
+                  ["Royalty", "0"],
+                  ["Agreement", "5 Years"],
+                  ["ROI", "24 Months"],
+                  ["Margins", "Retail $0 to %0%, Wholesale 10–12%"],
+                  ["Support", "Full Backend Support From Company"],
                 ].map(([label, value], idx) => (
                   <div
                     key={idx}
@@ -661,15 +661,15 @@ export default function Franchise() {
 
               <div className="space-y-2">
                 {[
-                  ["Module", "Single Outlet"],
-                  ["Area", "300–800 sq.ft"],
-                  ["Investment", "₹8L – ₹15L"],
-                  ["Franchise Fee", "Moderate"],
-                  ["Royalty", "Fixed %"],
-                  ["Agreement", "3–5 Years"],
-                  ["ROI", "12–18 Months"],
-                  ["Margins", "Medium"],
-                  ["Support", "Setup + Marketing Support"],
+                  ["Module", "Single Unit Outlet"],
+                  ["Area", "100–200 sq.ft"],
+                  ["Investment", "₹8L – ₹10L"],
+                  ["Franchise Fee", "No Franchise Fee"],
+                  ["Royalty", "No Royalty"],
+                  ["Agreement", "5 Years"],
+                  ["ROI", "18 Months"],
+                  ["Margins", "45 to 50% on Product MRP"],
+                  ["Support", "Full Backend Support from Company"],
                 ].map(([label, value], idx) => (
                   <div
                     key={idx}
